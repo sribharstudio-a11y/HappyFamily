@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Happy Family",
+    "slug": "happy-family",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#F5F7FA"
+    },
+    "ios": { "supportsTablet": true },
+    "android": { "adaptiveIcon": { "backgroundColor": "#F5F7FA" } }
+  }
+}
